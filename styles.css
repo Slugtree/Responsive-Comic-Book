@@ -1,0 +1,125 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face,serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+
+@media screen and (max-width: 480px){
+    body{
+        border: 2px solid black;
+    }
+    header img{
+        width: 100%;
+}
+    h1{
+        background-color: rgb(255, 200, 179);
+        text-align: center;
+    }
+    p{
+        text-align: center;
+        margin: 0px;
+    }
+
+    .size2, .size3{
+        display:none;
+    }
+    .size1{
+        width: 100%;
+    }
+}
+@media screen and (min-width: 480px){
+    header{
+        display: flex;
+        justify-content: center;
+    }
+    header img{
+        width: 50%;
+        
+    }
+    #sheet div{
+        display: flex;
+        justify-content: space-between;
+        align-items:start;
+        
+    }
+    .panel{
+        margin: 0px;
+    }
+    h1{
+        background-color: rgb(255, 219, 175);
+    }
+    p{
+        padding-left: 15px;
+    }
+
+}
+@media screen and (min-width: 960px){
+    header{
+        display: flex;
+        justify-content: center;
+
+
+    }
+    
+    header img{
+        width: 50%;
+        
+    }
+    #sheet{
+        background-color: rgb(211, 72, 72);
+        
+    }
+   #sheet h1{
+        background-color: rgb(211, 72, 72);
+        color: white;
+        border-bottom-width: 0px;
+    }
+
+    article div{
+        display: flex;
+        justify-content: space-between;
+    }
+    p{
+        padding: 5px;
+        margin: 10px;
+        
+    }
+}
+@media print{
+    h1{
+        border: none;
+    }
+    body{
+        background-color:white;
+
+    }
+    #sheet div{
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+    }
+}
